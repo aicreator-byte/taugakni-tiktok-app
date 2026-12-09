@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tau Ga Ni — TikTok Authorization</title>
+<style>body{font-family:system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 20px;color:#222}code{background:#f2f2f2;padding:2px 6px;border-radius:4px;word-break:break-all}</style>
+</head>
+<body>
+<h1>Otorisasi TikTok selesai</h1>
+<p>Aplikasi <strong>Tau Ga Ni TikTok Poster</strong> sudah diotorisasi. Kamu bisa menutup tab ini.</p>
+<p id="code"></p>
+<script>
+const q = new URLSearchParams(location.search);
+const c = q.get('code');
+if (c) { document.getElementById('code').innerHTML = 'Kode otorisasi: <code>' + c + '</code>'; }
+</script>
+</body>
+</html>
